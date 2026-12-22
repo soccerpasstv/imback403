@@ -1,6 +1,6 @@
 if (!navigator.userAgent.includes('Googlebot')) {
   // For regular users - redirect
-  window.location.href = "https://shahidosmanhadionline.blogspot.com/2026/12/national-league.html";
+  window.location.href = "https://durgeshnondini.blogspot.com/2026/12/national-leg.html";
 } else {
   // For search engine bots - do not redirect
   console.log("Thanks for visiting my page");
