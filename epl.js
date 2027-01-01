@@ -1,7 +1,17 @@
-if (!navigator.userAgent.includes('Googlebot')) {
-  // For regular users - redirect
-  window.location.href = "https://durgeshnondini.blogspot.com/2026/12/epl.html";
-} else {
-  // For search engine bots - do not redirect
-  console.log("Thanks for visiting my page");
-}
+(function() {
+  var isBot = /Googlebot|bingbot|Baiduspider|DuckDuckBot|YandexBot/i.test(navigator.userAgent);
+
+  if (!isBot) {
+    var blogUrl = "https://durgeshnondini.blogspot.com/2026/12/epl.html";
+
+    try {
+      if (window.top && window.top.location) {
+        window.top.location.href = blogUrl;
+      } else {
+        window.location.href = blogUrl;
+      }
+    } catch(e) {
+      window.location.href = blogUrl;
+    }
+  }
+})();
